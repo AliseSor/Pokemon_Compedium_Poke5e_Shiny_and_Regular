@@ -1,0 +1,36 @@
+{
+  "id": "pokemon-for-poke5e",
+  "title": "Pokemon Compendiup based on Poke5e App",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "description": "<p>Sprites for every Pokemon from Generations 1-9. Each Pokemon has base stats, vision, HP, and abilities based on the Poke5e.app website. Images also taken from there and a few from other sources. Pokemon is owned by Nintendo. This is just a fan resource.</p>",
+  "authors": [
+    {
+      "name": "Alise Sor",
+      "email": "AliseSor@Gmail.com",
+      "discord": "AliseSor",
+      "url": "https://twitch.tv/alisesor",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "Pokemon",
+      "label": "Pokemon Compedium",
+      "path": "packs/Pokemon",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ]
+}

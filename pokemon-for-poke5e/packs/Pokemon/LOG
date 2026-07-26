@@ -1,0 +1,30 @@
+2026/07/26-11:02:43.897 7810 Recovering log #1140
+2026/07/26-11:02:43.949 7810 Delete type=0 #1140
+2026/07/26-11:02:43.949 7810 Delete type=3 #1139
+2026/07/26-13:03:15.334 2b04 Level-0 table #1144: started
+2026/07/26-13:03:15.460 2b04 Level-0 table #1144: 124425 bytes OK
+2026/07/26-13:03:15.489 2b04 Delete type=0 #1142
+2026/07/26-13:03:15.559 2b04 Manual compaction at level-0 from '!actors!00375T31d0POLElF' @ 72057594037927935 : 1 .. '!folders!sh8RiltxD5qWSmAw' @ 0 : 0; will stop at '!actors!MEPyJFX9mTffkY6s' @ 110121 : 1
+2026/07/26-13:03:15.559 2b04 Compacting 2@0 + 0@1 files
+2026/07/26-13:03:15.633 2b04 Generated table #1145@0: 89 keys, 122952 bytes
+2026/07/26-13:03:15.633 2b04 Compacted 2@0 + 0@1 files => 122952 bytes
+2026/07/26-13:03:15.644 2b04 compacted to: files[ 0 1 5 0 0 0 0 ]
+2026/07/26-13:03:15.645 2b04 Delete type=2 #1121
+2026/07/26-13:03:15.653 2b04 Delete type=2 #1144
+2026/07/26-13:03:15.694 2b04 Manual compaction at level-0 from '!actors!MEPyJFX9mTffkY6s' @ 110121 : 1 .. '!folders!sh8RiltxD5qWSmAw' @ 0 : 0; will stop at (end)
+2026/07/26-13:03:15.694 2b04 Manual compaction at level-1 from '!actors!00375T31d0POLElF' @ 72057594037927935 : 1 .. '!folders!sh8RiltxD5qWSmAw' @ 0 : 0; will stop at '!actors.items!yR8zbnHVlgb2KB2r.uBtHuM4hT0Nxjs3u' @ 110163 : 1
+2026/07/26-13:03:15.694 2b04 Compacting 1@1 + 5@2 files
+2026/07/26-13:03:16.011 2b04 Generated table #1146@1: 718 keys, 2123643 bytes
+2026/07/26-13:03:16.342 2b04 Generated table #1147@1: 718 keys, 2126056 bytes
+2026/07/26-13:03:16.614 2b04 Generated table #1148@1: 718 keys, 2124184 bytes
+2026/07/26-13:03:17.094 2b04 Generated table #1149@1: 2821 keys, 2135516 bytes
+2026/07/26-13:03:17.386 2b04 Generated table #1150@1: 3611 keys, 1169192 bytes
+2026/07/26-13:03:17.386 2b04 Compacted 1@1 + 5@2 files => 9678591 bytes
+2026/07/26-13:03:17.414 2b04 compacted to: files[ 0 0 5 0 0 0 0 ]
+2026/07/26-13:03:17.414 2b04 Delete type=2 #829
+2026/07/26-13:03:17.415 2b04 Delete type=2 #830
+2026/07/26-13:03:17.415 2b04 Delete type=2 #831
+2026/07/26-13:03:17.416 2b04 Delete type=2 #832
+2026/07/26-13:03:17.417 2b04 Delete type=2 #833
+2026/07/26-13:03:17.417 2b04 Delete type=2 #1145
+2026/07/26-13:03:17.785 2b04 Manual compaction at level-1 from '!actors.items!yR8zbnHVlgb2KB2r.uBtHuM4hT0Nxjs3u' @ 110163 : 1 .. '!folders!sh8RiltxD5qWSmAw' @ 0 : 0; will stop at (end)
